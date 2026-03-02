@@ -1,0 +1,9 @@
+qiskit>=1.0.0
+qiskit-ibm-runtime
+qiskit-aer
+matplotlib
+pylatexenc
+sympy
+python-dotenv
+cryptography
+ruff
